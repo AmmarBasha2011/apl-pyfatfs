@@ -1,0 +1,20 @@
+{
+  "name": "pyfatfs",
+  "package": "pyfatfs",
+  "version": "1.0.0",
+  "title": "مكتبة pyfatfs — مكتبة pyfatfs للغة APL للغة APL",
+  "description": "مكتبة pyfatfs للغة APL. كلمات عربية للغة APL تلف حزمة pyfatfs.",
+  "entry": "pyfatfs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyfatfs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyfatfs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyfatfs"
+}
