@@ -3,7 +3,7 @@
  "package": "pyfatfs",
  "version": "1.0.0",
  "title": "مكتبة pyfatfs للغة APL",
- "description": "مكتبة pyfatfs للغة APL. كلمات عربية للغة APL تلف حزمة pyfatfs.",
+ "description": "قراءة أنظمة ملفات FAT وVFAT بأسماء عربية: الأدلة والقطاعات والتواريخ.",
  "entry": "pyfatfs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
